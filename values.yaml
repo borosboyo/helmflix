@@ -56,7 +56,7 @@ sonarr:
 
 maintainerr:
   enabled: true
-  image: ghcr.io/jorenn92/maintainerr:latest
+  image: ghcr.io/maintainerr/maintainerr:latest
   port: 6246
   volumes:
     data: /helmflix/data
